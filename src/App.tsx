@@ -155,7 +155,7 @@ export default function App() {
       <header className="glass-header">
         <div className="logo">
           <TrendingUp size={24} className="text-primary-accent" />
-          <span>PolyMini</span>
+          <span>Bet Anything</span>
         </div>
         {isConnected ? (
           <div className="wallet-pill">
